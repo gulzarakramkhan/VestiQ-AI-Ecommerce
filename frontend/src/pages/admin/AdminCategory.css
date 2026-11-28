@@ -1,0 +1,202 @@
+.adminCategory {
+  width: 100%;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.categoryTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.categoryTop h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.categoryTop button {
+  border: none;
+  background: #111;
+  color: white;
+  padding: 11px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.tableWrapper table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+.tableWrapper th,
+.tableWrapper td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.tableWrapper th {
+  background: #f5f5f5;
+}
+
+.iconCell {
+  font-size: 24px;
+}
+
+.editBtn,
+.deleteBtn {
+  border: none;
+  padding: 8px 10px;
+  margin-right: 7px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.editBtn {
+  background: #e7f1ff;
+  color: #0d6efd;
+}
+
+.deleteBtn {
+  background: #ffe5e5;
+  color: #dc3545;
+}
+
+/* Overlay */
+
+.categoryOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.categoryForm {
+  width: 100%;
+  max-width: 550px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 12px;
+}
+
+.categoryHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.categoryHeader h2 {
+  margin: 0;
+}
+
+.closeBtn {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.categoryBody {
+  padding: 20px;
+}
+
+.formRow {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.formRow label {
+  margin-bottom: 7px;
+  font-weight: 600;
+}
+
+.formRow input,
+.formRow textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.formRow textarea {
+  resize: vertical;
+}
+
+.submitBtn {
+  width: 100%;
+  border: none;
+  background: #111;
+  color: white;
+  padding: 12px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .adminCategory {
+    padding: 20px;
+  }
+
+  .categoryTop h1 {
+    font-size: 26px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .adminCategory {
+    padding: 15px 10px;
+  }
+
+  .categoryTop {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .categoryTop h1 {
+    font-size: 23px;
+  }
+
+  .categoryTop button {
+    padding: 9px 13px;
+    font-size: 13px;
+  }
+
+  .tableWrapper th,
+  .tableWrapper td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .categoryForm {
+    max-height: 95vh;
+  }
+
+  .categoryHeader {
+    padding: 15px;
+  }
+
+  .categoryBody {
+    padding: 15px;
+  }
+}
