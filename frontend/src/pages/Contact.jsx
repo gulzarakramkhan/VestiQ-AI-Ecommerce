@@ -22,7 +22,7 @@ const CONTACT_DETAILS = [
   {
     icon: FaPhoneAlt,
     title: "Phone",
-    value: "+91 98765 43210",
+    value: "+91 7052625242",
   },
   {
     icon: FaEnvelope,
